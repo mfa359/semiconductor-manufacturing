@@ -1,0 +1,533 @@
+{
+ "wafer_patterned.jpg": {
+  "title": "File:IMaGe 31072R – Silicon Wafer 20120926.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:IMaGe_31072R_%E2%80%93_Silicon_Wafer_20120926.jpg",
+  "author": "Rob Bulmahn",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "size": "3888x2592",
+  "desc": "View of a silicon wafer with color gradients."
+ },
+ "wafer_dies_closeup.jpg": {
+  "title": "File:Silicon Wafer 20190210.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg",
+  "author": "Enrique Jiménez",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "size": "6028x4012",
+  "desc": "View of a silicon wafer with color gradients."
+ },
+ "cleanroom_jlab.jpg": {
+  "title": "File:Semiconductor clean room.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Semiconductor_clean_room.jpg",
+  "author": "Aileen Devlin/Jefferson Lab from Newport News, USA",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "7556x5066",
+  "desc": "SRF Cavity Assembly Technician Juan Jordan, right, works on a niobium cavity inside the main Clean Room of the SRF Test Lab at Jefferson Lab on Wednesday, Dec. "
+ },
+ "cleanroom_yellow_litho.jpg": {
+  "title": "File:FMN Lab team (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FMN_Lab_team_(1).jpg",
+  "author": "FMNLab",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "size": "6148x4099",
+  "desc": "Trends are changing, and the number of girls and women who choose STEM careers in Russia is gradually increasing. In the photo, FMN Laboratory women engineers a"
+ },
+ "boule_museum.jpg": {
+  "title": "File:Single-crystal silicon boule.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Single-crystal_silicon_boule.jpg",
+  "author": "Sebastian Wallroth",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "2848x2136",
+  "desc": "Single-crystal silicon boule in Museum für Naturkunde Berlin, Germany."
+ },
+ "die_wirebonded.jpg": {
+  "title": "File:07R01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:07R01.jpg",
+  "author": "Mister rf",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "6500x4200",
+  "desc": "07R01 IF Amplifier/Demodulator Integrated Circuit Motorola GM350 transceiver"
+ },
+ "polysilicon_chunks.jpg": {
+  "title": "File:Polycrystalline silicon 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Polycrystalline_silicon_2.jpg",
+  "author": "Tiia Monto",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "size": "3459x3391",
+  "desc": "polycrystalline silicon in Deutsches Museum, Munich."
+ },
+ "polysilicon_rod.jpg": {
+  "title": "File:Polycrystalline silicon rod.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Polycrystalline_silicon_rod.jpg",
+  "author": "Warut Roonguthai",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "1360x1024",
+  "desc": "A hyperpure polycrystalline silicon rod made by the Siemens process for use in producing single-crystal silicon by the Czochralski process. It weighs 302 grams "
+ },
+ "package_bga.jpg": {
+  "title": "File:Sun Microsystems UltraSparc - Ball Grid Array.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sun_Microsystems_UltraSparc_-_Ball_Grid_Array.jpg",
+  "author": "Mister rf",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "2048x1988",
+  "desc": "Sun Microsystems UltraSparc- 200 MHz the Ball Grid Array"
+ },
+ "bga_on_board.jpg": {
+  "title": "File:BGA (ball grid array).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BGA_(ball_grid_array).jpg",
+  "author": "F5onr",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "3153x2365",
+  "desc": "Composant BGA (ball grid array) Les connexions ne sont pas visibles vue du dessus du composant."
+ },
+ "quartzite.jpg": {
+  "title": "File:Quartzite pieces.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quartzite_pieces.jpg",
+  "author": "King Waltz",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "3024x4032",
+  "desc": "These rocks are used for aesthetic and building construction purposes."
+ },
+ "sic_wafers.jpg": {
+  "title": "File:SiC wafers 6inch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SiC_wafers_6inch.jpg",
+  "author": "FDominec",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "886x638",
+  "desc": "A transport box containing two six-inch (∅150mm) wafers made of silicon carbide, to be used as substrates for homoepitaxial growth of SiC transistor layers by m"
+ },
+ "mcsi_wafer_grains.jpg": {
+  "title": "File:Multicrystalline silicon wafer with thin film iridescence.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Multicrystalline_silicon_wafer_with_thin_film_iridescence.jpg",
+  "author": "Radiotrefoil",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "3286x2041",
+  "desc": "A multicrystalline silicon wafer which has had a thin film of silicon nitride (on the order of 100 nanometres or less) deposited onto it. The silicon crystal gr"
+ },
+ "mono_vs_multi_si.jpg": {
+  "title": "File:Single-crystal and multicrystalline silicon wafers and solar cells.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Single-crystal_and_multicrystalline_silicon_wafers_and_solar_cells.tif",
+  "author": "IvanG-PV",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "2000x1995",
+  "desc": "Example of single-crystal (a) and multicrystalline (b) silicon wafers and solar cells (c-d). The grains in the finished multicrystalline solar cell are hardly r"
+ },
+ "cz_puller_1956.jpg": {
+  "title": "File:Silicon grown by Czochralski process 1956.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Silicon_grown_by_Czochralski_process_1956.jpg",
+  "author": "George E. Meyers",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "840x1085",
+  "desc": "A silicon crystal being grown by the Czochralski process at the Raytheon Corp. semiconductor plant in Newton, Massachusetts, USA, in 1956 for use in the first s"
+ },
+ "cz_seed_rod.jpg": {
+  "title": "File:Silicon seed crystal puller rod.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Silicon_seed_crystal_puller_rod.jpg",
+  "author": "Warut Roonguthai",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "1360x1024",
+  "desc": "A puller rod for growing silicon boules by Czochralski process. It is made from single-crystal silicon. The shiny tip is the part to be dipped into molten silic"
+ },
+ "cz_crucible_used.jpg": {
+  "title": "File:Czochralski method used crucible 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Czochralski_method_used_crucible_1.jpg",
+  "author": "No machine-readable author provided. Twisp assumed (based on copyright claims).",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "1536x2048",
+  "desc": "Title: Crucible used in Czochralski method Desc: This crucible was used to pull a silicon crystal by Czochralski method. Generally, the crucible breaks at the e"
+ },
+ "mbe_system.jpg": {
+  "title": "File:Molecular-beam epitaxy 412 RIBER system at LAAS-CNRS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Molecular-beam_epitaxy_412_RIBER_system_at_LAAS-CNRS.jpg",
+  "author": "QGravelier",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "4928x3264",
+  "desc": "English: Molecular-beam epitaxy system at LAAS-CNRS technological facility in Toulouse, France. Français : Système d'épitaxie par jet moléculaire à la centrale "
+ },
+ "wet_bench.jpg": {
+  "title": "File:WetEtchBench.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg",
+  "author": "",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "size": "2013x1123",
+  "desc": ""
+ },
+ "sem_instrument.jpg": {
+  "title": "File:Scanning Electron Microscope 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scanning_Electron_Microscope_01.jpg",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "2094x3720",
+  "desc": "Scanning Electron Microscope (SEM) (FEI Tecnai series) used for high-resolution surface imaging of materials and biological samples in a lab from India."
+ },
+ "pyrite_cube.jpg": {
+  "title": "File:Cubic crystal of pyrite in metamarlstone (Navajun, Spain) 1 (18942531190).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cubic_crystal_of_pyrite_in_metamarlstone_(Navajun,_Spain)_1_(18942531190).jpg",
+  "author": "James St. John",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "size": "3342x2673",
+  "desc": "Pyrite in metamarlstone from the Navajun area, Spain. (public display, Carnegie Museum of Natural History, Pittsburgh, Pennsylvania, USA) A mineral is a natural"
+ },
+ "gan_on_si_microled_wafer.jpg": {
+  "title": "File:Plessey Semiconductors Ltd GaN-on-Silicon microLED arrays on wafer.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Plessey_Semiconductors_Ltd_GaN-on-Silicon_microLED_arrays_on_wafer.png",
+  "author": "Palee93",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "1059x743",
+  "desc": "GaN-on-Silicon processed microLED arrays on wafer"
+ },
+ "rgb_led_smd.jpg": {
+  "title": "File:5050 SMD RGB LED.png",
+  "page": "https://commons.wikimedia.org/wiki/File:5050_SMD_RGB_LED.png",
+  "author": "Mister rf",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "6244x4210",
+  "desc": "5050 SMD RGB LED These LED chips are called SMD 5050 because the dimensions of the chips are 5.0mm x 5.0mm. Each contains three 20 mA LED chips in one housing, "
+ },
+ "gap_wafer.jpg": {
+  "title": "File:GaP-wafer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GaP-wafer.jpg",
+  "author": "Materialscientist",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "1776x1278",
+  "desc": "GaP wafer, one-side polished, S-doped n-type, sample length ~2 cm, thickness 0.430 mm"
+ },
+ "steel_grains_twins.jpg": {
+  "title": "File:Microstructure of a stainless steel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Microstructure_of_a_stainless_steel.jpg",
+  "author": "Djhé",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "size": "2472x1797",
+  "desc": "Microstructure of a metallographic section of a chemically etched stainless steel A961."
+ },
+ "galvanized_spangle.jpg": {
+  "title": "File:Galvanized surface.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Galvanized_surface.jpg",
+  "author": "The original uploader was Splarka at English Wikipedia.",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "900x600",
+  "desc": "A hot-dipped galvanized| steel tie plate for connecting wooden construction members. The steel is protected from corrosion by giving it a coating of zinc. The z"
+ },
+ "prism_rainbow.jpg": {
+  "title": "File:Prism flat rainbow (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg",
+  "author": "User:Kelvinsong",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "size": "3056x3056",
+  "desc": "Cropped black spaces on the right"
+ },
+ "spin_coaters_laas.jpg": {
+  "title": "File:Photoresist spin-coaters at LAAS 0448.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Photoresist_spin-coaters_at_LAAS_0448.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "3872x2592",
+  "desc": "Photoresist spin coating machines under inactinic light at LAAS-CNRS technological facility in Toulouse, France."
+ },
+ "photomask.jpg": {
+  "title": "File:Semiconductor photomask.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Semiconductor_photomask.jpg",
+  "author": "Peellden",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2000x2000",
+  "desc": "A photomask"
+ },
+ "furnace_laas.jpg": {
+  "title": "File:Centrotherm diffusion furnace at LAAS 0493.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Centrotherm_diffusion_furnace_at_LAAS_0493.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2592x3872",
+  "desc": "Furnaces used for diffusion and thermal oxidation at LAAS technological facility in Toulouse, France."
+ },
+ "implanter_laas.jpg": {
+  "title": "File:Ion implantation machine at LAAS 0522.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ion_implantation_machine_at_LAAS_0522.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "3872x2592",
+  "desc": "Ion implantation machine front end at LAAS-CNRS technological facility in Toulouse, France."
+ },
+ "sputter_system.jpg": {
+  "title": "File:Sputterer.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sputterer.JPG",
+  "author": "AlabamaUSA",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "4000x3000",
+  "desc": "A Denton Vacuum sputtering system in the labs of University of Alabama in Huntsville"
+ },
+ "evaporator_laas.jpg": {
+  "title": "File:Coating deposition machine by evaporation at LAAS 0473.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coating_deposition_machine_by_evaporation_at_LAAS_0473.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2592x2589",
+  "desc": "Evaporation machine used for metallizations at LAAS technological facility in Toulouse, France."
+ },
+ "pecvd_laas.jpg": {
+  "title": "File:STS multiplex PECVD machine at LAAS 0495.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:STS_multiplex_PECVD_machine_at_LAAS_0495.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2592x3872",
+  "desc": "STS Multiplex Plasma-enhanced chemical vapor deposition (PECVD) machine at LAAS technological facility in Toulouse, France."
+ },
+ "rie_laas.jpg": {
+  "title": "File:Reactive-ion etching system back end at LAAS 0503.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reactive-ion_etching_system_back_end_at_LAAS_0503.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2592x3872",
+  "desc": "Reactive-ion etching system back end at LAAS-CNRS technological facility in Toulouse, France."
+ },
+ "wet_etch_laas.jpg": {
+  "title": "File:Etching tanks at LAAS 0466.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Etching_tanks_at_LAAS_0466.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "3872x2592",
+  "desc": "Chromium and gold etching tanks at LAAS-CNRS technological facility in Toulouse, France."
+ },
+ "profilometer_laas.jpg": {
+  "title": "File:Contact profilometer at LAAS 0419.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Contact_profilometer_at_LAAS_0419.jpg",
+  "author": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2592x3872",
+  "desc": "A contact profilometer in cleanroom at LAAS technological facility in Toulouse, France."
+ },
+ "cmp_conditioner.jpg": {
+  "title": "File:Chemical-mechanical polishing (CMP-108, conditioner).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chemical-mechanical_polishing_(CMP-108,_conditioner).jpg",
+  "author": "cpxmn",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "size": "1024x768",
+  "desc": "Pad conditioner (Chiaping model 108) for the chemical-mechanical polishing (CMP), which removes material from uneven topography on a wafer surface until a flat "
+ },
+ "afm_zureks.jpg": {
+  "title": "File:Atomic force microscope by Zureks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Atomic_force_microscope_by_Zureks.jpg",
+  "author": "Zureks",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "568x435",
+  "desc": "Atomic force microscope (AFM/MFM) on the left with controlling computer on the right."
+ },
+ "wafer_prober.jpg": {
+  "title": "File:Wafer prober service configuration.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wafer_prober_service_configuration.jpg",
+  "author": "Ixnayonthetimmay",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "1500x1165",
+  "desc": "An Electroglas 4090μ+ semiconductor wafer prober in service configuration, with test head, probe card, cover panels and other accessories removed. Internal part"
+ },
+ "igbt_module_open.jpg": {
+  "title": "File:IGBT 2441.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:IGBT_2441.JPG",
+  "author": "Daniel*D",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2592x1944",
+  "desc": "l'intérieur d'un module (bras de pont, c'est-à-dire une moitié de pont en H) IGBT 400 A/ 600 V, technologie PT, incluant 2 × 2 IGBT en parallèle et 2 × 2 diodes"
+ },
+ "laser_diode_jpl.jpg": {
+  "title": "File:Diode laser.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diode_laser.jpg",
+  "author": "Jet Propulsion Laboratory website: http://technology.jpl.nasa.gov/gallery/index.cfm?page=imageDetail&ItemID=120&catId=8 ",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "3060x2036",
+  "desc": "Original caption: \"This technology is known as a Tunable Diode Laser (TDL) gas sensor. The heart of the TDL system is a small laser diode (about 2mm square) tha"
+ },
+ "mems_accel_board.jpg": {
+  "title": "File:FreescaleSemiconductor 3-Axis-MEMS-Accelerometer MMA8452Q 10953-01b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FreescaleSemiconductor_3-Axis-MEMS-Accelerometer_MMA8452Q_10953-01b.jpg",
+  "author": "SparkFun",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "size": "600x600",
+  "desc": "The MMA8452Q is a smart low-power, three-axis, capacitive MEMS accelerometer with 12 bits of resolution. This accelerometer is packed with embedded functions wi"
+ },
+ "glow_discharge_tube.jpg": {
+  "title": "File:Glow discharge regions.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glow_discharge_regions.jpg",
+  "author": "Derived file: Chetvorno Original file: Jannis Andrija Schnitzer",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "size": "3334x1380",
+  "desc": "A classic glow discharge in a Crookes tube, a glass gas discharge tube evacuated to a pressure of around 10-5 - 10-6 torr, with a metal electrode inside at eith"
+ },
+ "turbo_pump_rotor.jpg": {
+  "title": "File:Turbomolecular pump 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Turbomolecular_pump_1.jpg",
+  "author": "Karelj",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "2400x1558",
+  "desc": "Turbomolecular pump for mass spectrometer ICP-MS"
+ },
+ "argon_glow.jpg": {
+  "title": "File:Argon-glow.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Argon-glow.jpg",
+  "author": "Jurii",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "size": "968x968",
+  "desc": "Vial of glowing ultrapure argon. Original size in cm: 1 x 5"
+ },
+ "drie_micropillar.jpg": {
+  "title": "File:Micro-Pillar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Micro-Pillar.jpg",
+  "author": "Mgerlt",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "size": "4096x3775",
+  "desc": "Inductively Coupled Plasma - Deep Reactive Ion Etching (ICP-DRIE) of micro-pillars in silicon. The Bosh-processed typically used in these machines leads to very"
+ },
+ "dry_etch_test_structures.jpg": {
+  "title": "File:Dry etching test strucutres.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dry_etching_test_strucutres.jpg",
+  "author": "Mgerlt",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "size": "4096x3775",
+  "desc": "SEM picture of Inductively Coupled Plasma - Deep Reactive Ion Etching (ICP-DRIE) in silicon. The picture depicts a test structure that was used to test several "
+ },
+ "nist_mems_rm.jpg": {
+  "title": "File:New NIST Reference Materials for MEMS devices (8700921663).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:New_NIST_Reference_Materials_for_MEMS_devices_(8700921663).jpg",
+  "author": "National Institute of Standards and Technology",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "5705x3902",
+  "desc": "New NIST Reference Materials for MEMS devices are micromachined and further processed to contain miniature cantilevers, beams, stair-like step heights, microsca"
+ },
+ "wire_bonder_au.jpg": {
+  "title": "File:Gold wire for wire bonding.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_wire_for_wire_bonding.JPG",
+  "author": "User:Manfreeed",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "1600x1200",
+  "desc": "manual wire bonding workplace (with gold wire)"
+ },
+ "hermetic_can.jpg": {
+  "title": "File:Fairchild uA791KC.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fairchild_uA791KC.jpg",
+  "author": "Mister rf",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "3000x2400",
+  "desc": "The μA791 is a high performance monolithic Operational Amplifier constructed using the Fairchild Planar Epitaxial process, with input characteristics similar to"
+ },
+ "sims_tube_rca.jpg": {
+  "title": "File:Secondary Ion Mass Spectrometer (SIMS) Tube - DPLA - 2a22bbd17e962476005faf628d93a557 (page 4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Secondary_Ion_Mass_Spectrometer_(SIMS)_Tube_-_DPLA_-_2a22bbd17e962476005faf628d93a557_(page_4).jpg",
+  "author": "Honig, Richard E. (Richard Edward), 1917-2001",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "size": "8997x5791",
+  "desc": "This spectrometer tube was designed and built at RCA laboratories, Princeton, NJ in 1954 by Dr. Richard E. Honig (1917-2001) for pioneering work in the developm"
+ },
+ "tem_instrument.jpg": {
+  "title": "File:Transmission Electron Microscope Kemira.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Transmission_Electron_Microscope_Kemira.jpg",
+  "author": "kallerna",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "1944x2592",
+  "desc": "en:Transmission Electron Microscope (TEM) in laboratorios of Sachtleben Picments (Kemira Picments) titanium dioxide-factory in Kaanaa, Pori, Finland."
+ },
+ "gauge_blocks_nist.jpg": {
+  "title": "File:GageBlocks 003.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GageBlocks_003.jpg",
+  "author": "National Institute of Standards and Technology",
+  "license": "Public domain",
+  "license_url": "",
+  "size": "4431x4614",
+  "desc": "Representative sample in inches"
+ },
+ "probe_card.jpg": {
+  "title": "File:CIS probe card.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CIS_probe_card.jpg",
+  "author": "Jasycheng",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "4128x2322",
+  "desc": "CMOS image sensor probe card"
+ },
+ "decapped_die.jpg": {
+  "title": "File:Decapped MSP430F1101A.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Decapped_MSP430F1101A.jpg",
+  "author": "Travis Goodspeed",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "size": "3072x2304",
+  "desc": "Decapped MSP430F1101A"
+ },
+ "climatic_chamber.jpg": {
+  "title": "File:Climatic test chamber.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Climatic_test_chamber.jpg",
+  "author": "Cjp24",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": "2021x2448",
+  "desc": "Weiss heat/cold test chamber. Temperature range: –70 °C to +130 °C. Test space volume: 64 L."
+ },
+ "fib_sem_instrument.jpg": {
+  "title": "File:TESCAN S8000X.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TESCAN_S8000X.jpg",
+  "author": "Petrsk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": "5088x3648",
+  "desc": "Unique analytical platform for large-volume sample characterization and maximum universality in sample preparation"
+ },
+ "tin_whisker_esa.jpg": {
+  "title": "File:Tin whisker ESA385984.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tin_whisker_ESA385984.jpg",
+  "author": "European Space Agency",
+  "license": "CC BY-SA 3.0 igo",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "size": "1010x679",
+  "desc": "This may resemble an alien landscape, but it is actually a microscopic view of tin used to solder electronic components. The long shard rising from the surface "
+ }
+}

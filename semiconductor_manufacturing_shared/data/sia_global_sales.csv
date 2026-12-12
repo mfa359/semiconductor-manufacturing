@@ -1,0 +1,27 @@
+﻿year,sales_usd_billion,source
+2000,204.4,SIA 2021 Factbook text (WSTS)
+2001,139.0,SIA 2024 Factbook text (WSTS)
+2002,143,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2003,166,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2004,213,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2005,227,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2006,248,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2007,256,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2008,249,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2009,226,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2010,298,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2011,299,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2012,291,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2013,305,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2014,336,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2015,335,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2016,339,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2017,412,read from SIA 2024 Factbook p.5 chart (vector line; +/-1)
+2018,468.8,SIA press release Feb 2019
+2019,412.3,SIA press release Feb 2021 (2019 base)
+2020,440.4,SIA 2021 Factbook text (revised)
+2021,555.9,SIA 2021/2022 releases; 2024 Factbook chart
+2022,574.1,SIA press release Feb 2023
+2023,526.8,SIA press release Feb 2024
+2024,630.5,SIA press release Feb 2026 (revised 2024 base)
+2025,791.7,SIA press release 6 Feb 2026
