@@ -1,6 +1,6 @@
-# Semiconductor Manufacturing I, II, III
+# Fundamentals of Semiconductor Manufacturing
 
-Interactive lecture decks and process animations (view only).
+A Practical Introduction to Semiconductor Manufacturing (view only).
 
 **Open the site:** https://mfa359.github.io/semiconductor-manufacturing/
 
